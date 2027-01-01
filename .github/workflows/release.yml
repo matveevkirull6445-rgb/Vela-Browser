@@ -1,0 +1,30 @@
+name: Publish Vela 0.3.2
+on:
+  push:
+    branches: [main]
+    paths: ['release/0.3.2.md']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: release-vela-032
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          persist-credentials: false
+      - name: Test browser logic
+        run: node --test source/tests.js
+      - name: Assemble verified standalone Windows build and sources
+        run: |
+          set -euo pipefail
+          curl --retry 3 --fail --location --silent --show-error https://github.com/electron/electron/releases/download/v45.8.3/electron-v45.8.3-win32-x64.zip -o "$RUNNER_TEMP/engine.zip"
+          python3 release/assemble.py "$RUNNER_TEMP/engine.zip" dist
+      - name: Publish Vela for Windows x64
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create v0.3.2 dist/* --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "Vela 0.3.2 · Windows x64" --notes-file release/0.3.2.md
