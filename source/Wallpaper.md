@@ -1,0 +1,7 @@
+# Alpine
+
+[Фон стартовой страницы](app/alpine.png) создан встроенным инструментом Imagegen.
+
+## Промпт
+
+Use case: stylized-concept. A stunning premium desktop wallpaper, 2048x1152 widescreen landscape, no text or UI. Painterly cinematic alpine wilderness at blue hour in deep indigo, black-purple, periwinkle, soft lilac. A very wide valley with multiple beautifully separated layers of misty violet mountain ridges, detailed rugged craggy peaks along the LEFT and RIGHT edges, dark silhouettes of evergreen pine forests framing the bottom two corners, and an exquisitely still lake in the bottom fifth reflecting a narrow ribbon of soft luminous lilac-pink dusk at the low horizon. Asymmetrical composition. In the upper right at 80% across 23% down, one small slender glowing white crescent moon. A few faint delicate stars scattered in a clean deep charcoal navy to muted violet gradient sky. A few thin wispy elongated lavender clouds near the sides catch the last light. Keep the central 55 percent particularly calm and empty with softly graduated dark purple sky. Place the bright horizon very low at 74 percent down the picture, show plenty of vast dark sky. Art directed high-end minimalist digital matte painting, rich tonal depth, crisp edges, atmospheric and dreamlike, quiet and sophisticated, subtle film grain. No people, no buildings, no letters, no watermark, no frame, no screens, no graphics. Not vector art.

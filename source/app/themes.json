@@ -1,0 +1,82 @@
+{
+  "alpine": {
+    "name": "Альпы",
+    "group": "nature"
+  },
+  "tide": {
+    "name": "Прибой",
+    "group": "nature"
+  },
+  "sakura": {
+    "name": "Ханами",
+    "group": "nature"
+  },
+  "dune": {
+    "name": "Сахара",
+    "group": "nature"
+  },
+  "mist": {
+    "name": "Туман",
+    "group": "nature"
+  },
+  "orbit": {
+    "name": "Орбита",
+    "group": "nature"
+  },
+  "apex": {
+    "name": "Форсаж",
+    "group": "game"
+  },
+  "neon": {
+    "name": "Неон",
+    "group": "game"
+  },
+  "ronin": {
+    "name": "Ронин",
+    "group": "game"
+  },
+  "pilot": {
+    "name": "Пилот",
+    "group": "game"
+  },
+  "rift": {
+    "name": "Разлом",
+    "group": "game"
+  },
+  "circuit": {
+    "name": "Импульс",
+    "group": "game"
+  },
+  "night": {
+    "name": "Сумерки",
+    "group": "quiet"
+  },
+  "graphite": {
+    "name": "Графит",
+    "group": "quiet"
+  },
+  "marine": {
+    "name": "Глубина",
+    "group": "quiet"
+  },
+  "pine": {
+    "name": "Хвоя",
+    "group": "quiet"
+  },
+  "ash": {
+    "name": "Пепел",
+    "group": "quiet"
+  },
+  "cherry": {
+    "name": "Вишня",
+    "group": "quiet"
+  },
+  "carbon": {
+    "name": "Карбон",
+    "group": "quiet"
+  },
+  "black": {
+    "name": "Оникс",
+    "group": "quiet"
+  }
+}

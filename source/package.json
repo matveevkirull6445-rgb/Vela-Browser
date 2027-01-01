@@ -1,0 +1,16 @@
+{
+  "name": "vela-browser",
+  "version": "0.3.2",
+  "private": true,
+  "scripts": {
+    "start": "electron app",
+    "build": "node build.js",
+    "benchmark": "electron benchmark.js",
+    "test": "node --test tests.js"
+  },
+  "devDependencies": {
+    "@electron/asar": "3.4.1",
+    "electron": "45.8.3",
+    "rcedit": "4.0.1"
+  }
+}

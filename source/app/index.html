@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Vela</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="themes.css"><link rel="stylesheet" href="modes.css">
+<link rel="stylesheet" href="settings.css"><script defer src="icons.js"></script><script defer src="modes.js"></script><script defer src="settings.js"></script><script defer src="ui.js"></script></head>
+<body class="alpine" tabindex="-1">
+<header>
+ <div id="strip"><div class="brand"><span class="mark"></span></div><div id="tabs"></div>
+ <button data-icon="plus" data-act="new" title="Новая вкладка · Ctrl+T"></button>
+ <div class="space"></div><button hidden id="countdown" data-panel="timer" title="Таймер"></button><div id="windows"><button data-act="min" title="Свернуть" data-icon="min"></button><button data-act="max" id="max" title="Развернуть"></button><button data-icon="close" data-act="quit" title="Закрыть окно"></button></div></div>
+ <nav>
+ <button id="back" data-act="back" data-icon="back" title="Назад · Alt+←"></button>
+ <button id="forward" data-act="forward" data-icon="forward" title="Вперёд · Alt+→"></button>
+ <button id="reload" data-act="reload" title="Обновить · F5" data-icon="reload"></button>
+ <button data-act="home" data-icon="home" title="Стартовая страница · Alt+Home"></button>
+ <form id="omni"><span id="scheme"></span><input id="url" autocomplete="off" spellcheck="false" aria-label="Адресная строка" placeholder="Поиск или адрес сайта"><button type="button" id="star" data-act="star" data-icon="star" title="В закладки · Ctrl+D"></button></form>
+ <button hidden id="storeAction" class="primary">Установить в Vela</button>
+ <button id="game" data-act="game"><span data-icon="game"></span><b>Игровой режим</b><i></i></button>
+ <span id="privateBadge" hidden><span data-icon="private"></span>Инкогнито</span>
+ <div id="pinnedAddons"></div>
+ <button data-panel="addons" data-icon="puzzle" title="Расширения"></button>
+ <button id="get" data-panel="downloads" data-icon="get" title="Загрузки · Ctrl+J"></button>
+ <button data-panel="menu" data-icon="menu" title="Меню Vela"></button>
+ </nav>
+</header>
+<aside id="rail" aria-label="Игровая панель">
+ <button data-panel="resources" data-icon="gauge" title="Ресурсы Vela · Ctrl+Shift+G"></button>
+ <button data-panel="sleepers" data-icon="tabs" title="Фоновые вкладки"></button>
+ <hr>
+ <button data-panel="timer" data-icon="timer" title="Таймер"></button>
+ <button data-panel="notes" data-icon="notes" title="Игровые заметки"></button>
+ <button data-act="pin" id="pin" data-icon="pin" title="Поверх других окон"></button>
+ <button data-act="silent" id="silent" data-icon="sound" title="Выключить весь звук · Ctrl+Shift+M"></button>
+ <div class="push"></div>
+ <button data-panel="themes" data-icon="image" title="Темы"></button>
+ <button data-panel="settings" data-icon="gear" title="Настройки"></button>
+</aside>
+<main id="start" hidden>
+ <div id="scene"></div>
+ <section id="center">
+  <h1><span class="mark"></span>Vela</h1>
+  <div id="secret"><span data-icon="private"></span><h2>Режим инкогнито</h2><p>История и данные сайтов не сохраняются после закрытия окна. Скачанные файлы останутся на компьютере.</p></div>
+  <form id="search"><button id="engine" type="button" title="Выбрать поисковую систему"></button>
+  <input id="query" aria-label="Поиск" autocomplete="off" spellcheck="false">
+  <button class="submit" data-icon="forward" title="Перейти"></button></form>
+  <div id="links"></div>
+ </section>
+ <footer>
+ <button id="meters" data-panel="resources" title="Ресурсы Vela · Ctrl+Shift+G">
+ <span data-icon="chip"></span>CPU <b data-cpu>—</b><i></i><span data-icon="ram"></span>Память <b data-ram>—</b><i></i><span data-icon="sleep"></span><b data-frozen>0</b>
+ </button>
+ <div id="time"><strong></strong><span></span></div>
+ <button id="customize" data-panel="themes"><span data-icon="gear"></span>Настроить</button>
+ </footer>
+</main>
+<main id="error" hidden><div><span data-icon="warn"></span><h2>Не удалось открыть страницу</h2><p></p><button class="primary" data-act="reload">Повторить</button></div></main>
+<main id="preferences" hidden>
+  <div class="settings-shell">
+    <div id="sections"><h2>Настройки</h2><label class="filter"><span data-icon="search"></span><input id="filter" type="search" placeholder="Поиск по настройкам" autocomplete="off"></label><div id="sectionList"></div></div>
+    <div id="options"></div>
+  </div>
+</main>
+<div id="layer" hidden><div id="panel" role="dialog"></div></div><div id="toast" hidden></div>
+</body></html>
