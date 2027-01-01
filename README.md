@@ -5,6 +5,8 @@ Vela — браузер для Windows на Chromium с игровым режи�
 
 **[Скачать установщик · 520 КБ](https://github.com/matveevkirull6445-rgb/Vela-Browser/raw/refs/heads/main/downloads/VelaSetup-0.3.2.exe)** · [Скачать ZIP с установщиком · 447 КБ](https://github.com/matveevkirull6445-rgb/Vela-Browser/raw/refs/heads/main/downloads/VelaSetup-0.3.2.zip)
 
+[Релиз v0.3.2](https://github.com/matveevkirull6445-rgb/Vela-Browser/releases/tag/v0.3.2) · [Готовая сборка с Chromium](https://github.com/matveevkirull6445-rgb/Vela-Browser/releases/download/v0.3.2/Vela-0.3.2-Windows-x64.zip) · [Исходники ZIP](https://github.com/matveevkirull6445-rgb/Vela-Browser/releases/download/v0.3.2/Vela-0.3.2-Source.zip) · [Инструкции по сборке](source/README.md#разработка)
+
 1. Запустите `VelaSetup-0.3.2.exe`. Если скачали ZIP, предварительно распакуйте его.
 2. Нажмите «Установить». Понадобятся интернет и около 1 ГБ свободного места для временных файлов.
 3. Нажмите «Открыть Vela». В дальнейшем браузер можно запустить через меню «Пуск».
